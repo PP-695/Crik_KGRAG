@@ -1,0 +1,31 @@
+# Neo4j driver
+neo4j==5.28.2
+
+# Haystack 2.x + optional Neo4j integration
+haystack-ai==2.9.0
+neo4j-haystack==2.2.1
+sentence-transformers==2.7.0
+
+# LangChain + integrations
+langchain==0.3.27
+langchain-neo4j==0.1.1
+langchain-groq==0.2.4
+
+# Groq via OpenAI-compatible endpoint
+openai==1.59.9
+
+# Graph algorithms
+networkx==3.4.2
+python-louvain==0.16
+scikit-learn==1.5.2
+
+# Data processing
+pandas==2.2.3
+requests==2.32.3
+tqdm==4.67.1
+
+# App
+streamlit==1.41.1
+
+# Utils
+python-dotenv==1.0.1
